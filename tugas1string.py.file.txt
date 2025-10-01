@@ -1,0 +1,9 @@
+nama_depan = "nazila"
+nama_belakang = 'syarifah'
+nama_lengkap = nama_depan + ' ' + nama_belakang
+usia = '18'
+alamat = 'PulauNangka'
+kata_mutiara = "Berjalan tanpa lihat belakang"
+print(nama_lengkap, '(' + usia + ')', ',', 'dari', alamat, ', kata mutiara:', kata_mutiara)
+
+#output: nazila (18) , dari PulauNangka , kata mutiara: Berjalan tanpa lihat belakang
